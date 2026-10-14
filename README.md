@@ -3,6 +3,7 @@
 ### Mobile Software Engineer
 
 📱 **Flutter • React Native • Firebase**
+🧠 **Machine Learning • Computer Vision • AI Engineering**
 
 I design and build modern, high-performance mobile applications centered around user experience.
 
@@ -18,6 +19,7 @@ Currently a developer at **DeafSync**, I specialize in mobile development while 
   <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 </p>
 
@@ -27,9 +29,81 @@ Currently a developer at **DeafSync**, I specialize in mobile development while 
 - ⚛️ React Native
 - 🎯 Dart
 - JavaScript
+- 🐍 Python (computer vision & tooling)
 - Firebase
 - REST APIs
 - Git & GitHub
+
+---
+
+## 🌍 Open Source
+
+### 🤟 [Mimo](https://github.com/Monde123/Mimo)
+
+A minimal pipeline that turns a 2D sign-language video into an animation clip for a 3D avatar.
+
+**What it does**
+
+- Extracts body and hand landmarks with MediaPipe
+- Smooths and filters noisy frames
+- Exports directly to BVH to inspect the motion before retargeting
+- Optionally converts landmarks to Mixamo-style bone rotations and animation JSON
+- Ships a `mimo` command-line tool and a small HTTP API for app integration
+
+**Stack**
+
+`Python` • `MediaPipe` • `Flask` • `BVH` • `Mixamo`
+
+**License:** MIT
+
+---
+
+### 🧩 [ReadMy](https://github.com/Monde123/ReadMy)
+
+A GitHub profile README generator that stays readable without Shields, Vercel or Heroku.
+
+**What it does**
+
+- Ten ready-to-use profile templates
+- A zero-dependency Node CLI (`list`, `render`, `adapt`)
+- A skill that adapts a profile from your own data without inventing repositories, degrees or numbers
+
+**Stack**
+
+`Node.js` • `Markdown` • `SVG`
+
+**License:** MIT
+
+---
+
+### 🏗️ [Mono2Micro](https://github.com/Monde123/Mono2Micro) *(early stage)*
+
+A command-line agent that helps migrate a monolith to microservices step by step, inspired by the guidance of Hammad et al. (2023).
+
+**What it does**
+
+- Offline-first analysis of the codebase: dependency graph and data layer
+- Plans small, reversible Strangler Fig steps
+- Applies each step on an isolated Git branch, only after explicit human approval
+- Optional LLM assistance using **your own API key** (never stored)
+
+**Status:** experimental. Known limitations are documented in the repository.
+
+**Stack**
+
+`Python` • `Git` • `LLM (optional)`
+
+**License:** source-available, non-commercial
+
+<!--
+Uncomment once the repository has a license file:
+
+### 🎯 [mark-target](https://github.com/Monde123/mark-target)
+
+Marker-based 3D retargeting between motion formats (HybrIK `.pk`, BVH, Mixamo `.glb`, VRM).
+
+`Python` • `Kabsch` • `BVH` • `VRM`
+-->
 
 ---
 
@@ -100,7 +174,8 @@ A school management platform enabling comprehensive tracking of educational inst
 - 📚 Working on the **Flutter for Beginners** series
 - 📊 Learning **Data Engineering**
 - 🚀 Developing **Me**
-- 💡 Creating open-source projects
+- 🤟 Building open-source tools around sign-language animation (**Mimo**)
+- 🏗️ Experimenting with agent-assisted monolith migration (**Mono2Micro**)
 
 ---
 
@@ -129,7 +204,7 @@ A school management platform enabling comprehensive tracking of educational inst
 
 📧 **koudankomoise@gmail.com**
 
-💼 **LinkedIn**  
+💼 **LinkedIn**
 https://www.linkedin.com/in/moïse-koudanko-259a7b26b
 
 ---
