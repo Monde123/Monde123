@@ -18,7 +18,7 @@
 
 <h2>Stack</h2>
 <ul>
-<li><strong>Langages</strong> — TypeScript, TeX, Dart</li>
+<li><strong>Langages</strong> — TypeScript, TeX, Dart, Flutter, Python</li>
 </ul>
 
 <h2>Projets</h2>
